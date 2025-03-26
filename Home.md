@@ -106,10 +106,11 @@
 
 
 ## Insights and Business Impact
-By revealing the keyword-based scoring metric for ESG report quality, businesses can strategically format their report to maximize their scores, encouraging compliance to industry best practices in report structure, indicators used and terminology followed.
-By
+By developing a dependable and streamlined ESG data extraction process, investors and stakeholders can effectively evaluate a company's ESG performance, enabling them to focus on the most critical risks flagged out by the model, rather than going through all aspects of the report.
 
-By allowing customization on the subset of indicators, investors and ESG analysts can adapt the algorithm to their own financial and professional priorities, facilitating speedy information retrieval, optimizing the identification of ESG weaknesses (identified by lower scores) and increasing stakeholder engagement.
+By revealing the keyword-based scoring metric for ESG report quality, businesses can strategically format their report to maximize their scores, encouraging compliance to industry best practices in report structure, indicators used, and terminology followed.
+
+By allowing customization on the subset of indicators, investors and ESG analysts can adapt the algorithm to their own financial and professional priorities, facilitating speedy information retrieval, optimizing the identification of ESG weaknesses of their focus (identified by lower scores) and increasing stakeholder engagement.
 
 By enabling analysts to manually configure the weights of sentiment analysis on the final score, they can implement rule-based adjustments to specially account for problematic companies with a history of controversy, which can be identified from the inclusion of external sources. This optimizes the strategic allocation of specialists for third-party auditing and verification.
 
