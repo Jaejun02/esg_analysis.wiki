@@ -9,11 +9,11 @@
 
 ## Project Overview
 
-| **Objective**       | Text |
+| **Objective**       | This project aims to develop an automated ESG data extraction system that extracts and evaluates key ESG-related information from ESG reports, presenting actionable insights in an accessible format to various stakeholders through a PowerBI dashboard.|
 |-----------------------|------|
 | **Problem Statement**       | Text |
 | **Industry Context**   | Text |
-| **Why It's a Problem**   | Text |
+| **Why It's a Problem**   | The absence of ESG-guided investment halts the uptake of sustainable efforts in business operations, leaving companies vulnerable to climate risks and unaccountable for neglecting ethical standards. Standardizing the evaluation landscape removes barriers to investment, increasing expenditure to increase the resilience of companies to climate change. An automated system allows for greater consistency and efficiency in providing them with actionable insights and drives informed decision-making. |
 
 ## Business Questions
 
