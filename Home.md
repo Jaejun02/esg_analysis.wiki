@@ -88,11 +88,7 @@
 
 ### Question 10: How can we measure the long-term impact of ESG performance on company sustainability and financial outcomes?
 
-| **Data and Analysis**       | We gathered the financial data of the automotive companies alongside their ESG scores across the years. We utilised panel regression analysis, a unique statistical method that analyzes the data across multiple companies over time.
-
-Dependent Variable: Market Capitalization (log-transformed)
-Independent Variable: ESG Score 
-Control Variables: Industry classification and macroeconomic factors (e.g., GDP growth, interest rates). |
+| **Data and Analysis**       | We gathered the financial data of the automotive companies alongside their ESG scores across the years. We utilised panel regression analysis, a unique statistical method that analyzes the data across multiple companies over time. Dependent Variable: Market Capitalization (log-transformed) Independent Variable: ESG Score  Control Variables: Industry classification and macroeconomic factors (e.g., GDP growth, interest rates). |
 |-----------------------|------|
 | **Key Insight**   | Higher ESG scores are positively correlated with market capitalization over time. This suggests that companies investing in ESG initiatives tend to experience higher long-term financial growth and stability. |
 | **Business Impact**   | Strong ESG performance is crucial in enhancing long-term company sustainability and boosting investor confidence. Companies should prioritize ESG strategies to attract investors and drive sustainable financial growth. In contrast, investors should consider ESG scores in their decision-making, as firms with strong ESG practices tend to experience stable and reliable growth. |
