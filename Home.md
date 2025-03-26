@@ -19,79 +19,83 @@
 
 ### Question 1: How can we develop an effective NLP algorithm to extract ESG information from unstructured reports?
 
-| **Data and Analysis**| Our approach to extracting ESG information involved using OCR and layout analysis to extract text and tables, followed by LLMs to extract indicator-specific data. The key challenge was providing the right context. We tested three methods: (1) classifying sentences with ESG-BERT, (2) embedding section summaries in a vector database for semantic and key-word retrieval, and (3) embedding full sections instead of summaries for retrieval. |
+| **Data and Analysis** | Our approach to extracting ESG information involved using OCR and layout analysis to extract text and tables, followed by LLMs to extract indicator-specific data. The key challenge was providing the right context. We tested three methods: (1) classifying sentences with ESG-BERT, (2) embedding section summaries in a vector database for semantic and key-word retrieval, and (3) embedding full sections instead of summaries for retrieval. |
 |-----------------------|------|
 | **Key Insight**   | Our trials showed that ESG-BERT often misclassified key ESG information, and some models were biased, predicting the same label over 80% of the time. The summarized-text vector database performed poorly due to information loss, while the full-text embedded vector database achieved 84% accuracy in retrieving relevant context. As a result, we adopted a full-text embedded vector database and an LLM for effective ESG information extraction. |
 | **Business Impact**   | Businesses, especially in volatile industries like automotive, should use both quantitative and qualitative methods to demonstrate the quality of their governance. Quantitative metrics, such as "Years of Experience" and "Remuneration," help convey confidence and sustainability to investors. These values also allow for time-based analysis, where improvements can signal positive growth to investors. |
 
 ### Question 2: How can we ensure the accuracy and reliability of the extracted ESG information?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | We validated extraction accuracy for 10 reports by comparing model data with manually identified information. For quantitative indicators, we scored accuracy if the model’s output matched our answers. Qualitative indicators on a 5-point scale  for their relevance to the selected indicator, with 0 for empty or irrelevant sentences. This human validation loop enabled us to review limitations in the model, which guided future model selections and weight adjustments. |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Our model achieved 74.9% overall accuracy, with 87.7% for quantitative indicators. The accuracy score treated empty cells as correct when the data was missing. To minimize risk of hallucinations affecting insights, we focused on maintaining a low hallucination rate of 2.68% for quantitative data across multiple validation trials. |
+| **Business Impact**   | Output must be sampled and verified by external ESG specialists and internal auditors to ensure the accuracy of company data and ESG categories. A strict threshold for hallucinations on critical indicators like corruption can be imposed to ascertain algorithm quality, guiding decisions on retraining or recalling previous scores. |
 
 
 ### Question 3: How can we make the algorithm adaptable to changing ESG Reporting standards?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | To handle varying ESG standards like GRI, we updated our JSON files and database with GRI indicators and tokenized the text using bge-m3 for embedding. These embeddings were indexed in FAISS, enabling standard-specific queries. The setup is generalizable for other international standards. We also used LLMs trained on recent reports to adapt to evolving terminology and monitored new or increasingly used terms for manual updates.|
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Combining SASB’s automotive-specific guidelines with GRI standards yielded the highest extraction accuracy across indicators. This highlights how selecting the right predictors early maximizes output quality and quantity, emphasizing the need for ESG domain expertise in model design. |
+| **Business Impact**   | By manually selecting new indicators of interest, and configuring them with keywords and background knowledge, ESG analysts can adapt the model to any standard. The model can also extract industry indicators of the highest materiality, optimizing the review of critical sustainability issues like decarbonization efforts. Investors can accurately judge performance and make location-specific investments (e.g. SGX, Singapore). |
 
 
 ### Question 4: What are the potential limitations of NLP in extracting ESG data, and how can we address them?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | Most traditional methods and BERT were not able to extract ESG data efficiently as they struggled to understand the required contexts. This is mostly due to the limited context window of BERT based models and their inflexibility to understand new context without training. Therefore, a flexible model that can adapt to new contexts without retraining, and that can understand longer contexts are required. |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Using ESG-BERT, many relevant insights were classified under umbrella terms such as “strategy implementation” or classified as “unrelated”, leading to imbalanced classifications. A well-chosen ESG-related context and an LLM can address this issue effectively; Our revised approach of semantic and keyword-based searching was more successful in classifying and extracting relevant terms. |
+| **Business Impact**   | Companies should utilize terms from established guidelines by having similar glossaries or adopting their measurement metrics. Standardization increases the interpretability of the report and returns higher ESG scores. Analysts in highly specialized fields should also utilize models with advanced abilities in keyword recognition and matching. |
 
 
 ### Question 5: How can we ensure the scalability of the ESG data extraction system to handle large volumes of reports from multiple industries?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | We reviewed how the system performs under different deployment setups by looking at factors like speed, efficiency, and cost. Key areas included the use of dynamic batching to speed up processing, simplified deployment using Docker, and model optimization techniques that reduce size while keeping accuracy. |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Our findings show that dynamic batching makes better use of GPU resources and boosts processing speed. Optimizing the model helps reduce response time without sacrificing performance, and Docker makes it easier to deploy the system across cloud platforms. |
+| **Business Impact**   | Cloud-ready models minimally disrupt operations in their installation and updating, reducing downtime for company operations. To adjust to the computational capacity and demands of companies, ESG products should be delivered as a readily deployable model, enabling easy integration into existing computing infrastructure. More so, for sale to smaller companies without great computing power, containerization enables them to spread ESG operations across devices, dramatically decreasing costs and increasing the product’s attractiveness. |
 
 ### Question 6:  How can we evaluate ESG performance using the structured data obtained from the algorithm?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | For quantitative indicators, we calculated the benchmarks to store their differences; for qualitative indicators, we performed sentiment analysis using LLMs, assigning a score of 1, 0, and -1. By determining the weight of each indicator based on its importance, and along with the benchmark differences, we calculated the performance score.  |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | We produced ESG score for each company as an overview performance; to obtain a deeper insight, we utilized heuristics and LLMs to flag out potential risks such as empty outputs, values above threshold, and potentially greenwashing statements. This will inform stakeholders the areas in need of manual intervention and analysis. |
+| **Business Impact**   | Real-time visualization will notify human analyst via model-generated risk flags, which will enable manual adjustment to sentiment score weightage for companies with a history of problematic practices like greenwashing. However, model outputs should be compared with reputable sources and analyzed by human analysts periodically to ensure persistently high model performance.|
 
 
 ### Question 7:  What are the key trends in ESG performance within the selected industry?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | Initially, we observed significant underreporting, with about 70% of companies not reporting on 20 out of the 35 indicators. Additionally, for certain measures such as 'Total Greenhouse Gas Emissions' and 'Total Energy Consumption,' the variability among larger companies was higher than that of the overall dataset. |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Our extraction and analysis revealed widespread inconsistencies in ESG reporting frameworks, with significant amounts of data unable to be extracted. Since the reporting criteria are not mandatory, companies can choose or mix standards based on their convenience. While some variance in greenhouse gas (GHG) emissions or water usage across company sizes is expected, we observed considerable variability within each group. This indicates that specific standards for what to include in measures like GHG emissions are unclear, with some companies potentially omitting relevant subcategories. |
+| **Business Impact**   | The underreporting and inconsistencies in ESG frameworks hinder accurate sustainability assessments and comparability. Standardizing criteria would improve data accuracy, raising investor confidence and aligning companies with global sustainability goals. |
 
 ### Question 8: How can we present ESG performance insights in a clear and actionable way?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | We stored quantitative ESG data in SQL and summarised ESG reports in a FAISS vector database. The data pipeline applies thresholds to flag critical indicators and benchmarks company performance against peers. Processed data feeds into a Power BI dashboard featuring overall ESG scores and dedicated Environmental, Social and Governance sections with historical trends and KPIs.|
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | The dashboard consolidates complex ESG data into clear, actionable visualisations. Users can track performance over time, compare against the industry benchmarks, and promptly identify areas of potential ESG risk. This enables focused monitoring of material ESG issues. |
+| **Business Impact**   | By automating ESG data analysis and reporting, the dashboard empowers stakeholders to make timely, data-driven decisions. Companies can better manage ESG risks, demonstrate accountability to investors and regulators, and thus, strengthen stakeholder trust by creating long-term business value.  |
 
 
 ### Question 9: How can we integrate external data sources, such as news articles or social media, into the ESG performance evaluation?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | We used Web-Scraping tools and APIs to retrieve sentences from new articles related to an industry, company, and ESG topics. For social media data, we classified the text’s sentiments using NLP models and assigned weights to each sentiment score based on reliability. Aggregated scores will provide public perception of a company’s ESG commitment. |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | For around 80% of the companies analyzed, no ESG controversies were identified, largely due to the large amount of international and medium-sized operations with less English media coverage Online sentiments were also challenging to amass due to limited awareness of the production of automotives, which consisted mainly of employee reviews. |
+| **Business Impact**   | Identifying the gaps between self-reported ESG performance and public sentiment will ensure unbiased ESG performance evaluation. Investors focused on SMEs can use ESG products with translation capacities to capture online sentiments from local news. Where public sentiment is low, relying on third-party databases that track corporate misconduct like violationtracker.goodjobsfirst.org is advisable.  |
 
 
 ### Question 10: How can we measure the long-term impact of ESG performance on company sustainability and financial outcomes?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | We gathered the financial data of the automotive companies alongside their ESG scores across the years. We utilised panel regression analysis, a unique statistical method that analyzes the data across multiple companies over time.
+
+Dependent Variable: Market Capitalization (log-transformed)
+Independent Variable: ESG Score 
+Control Variables: Industry classification and macroeconomic factors (e.g., GDP growth, interest rates). |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Higher ESG scores are positively correlated with market capitalization over time. This suggests that companies investing in ESG initiatives tend to experience higher long-term financial growth and stability. |
+| **Business Impact**   | Strong ESG performance is crucial in enhancing long-term company sustainability and boosting investor confidence. Companies should prioritize ESG strategies to attract investors and drive sustainable financial growth. In contrast, investors should consider ESG scores in their decision-making, as firms with strong ESG practices tend to experience stable and reliable growth. |
 
 
 ## Insights and Business Impact
