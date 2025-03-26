@@ -93,7 +93,7 @@
 |-----------------------|------|
 | **Data and Analysis**       | We used Web-Scraping tools and APIs to retrieve sentences from new articles related to an industry, company, and ESG topics. For social media data, we classified the text’s sentiments using NLP models and assigned weights to each sentiment score based on reliability. Aggregated scores will provide public perception of a company’s ESG commitment. |
 | **Key Insight**   | For around 80% of the companies analyzed, no ESG controversies were identified, largely due to the large amount of international and medium-sized operations with less English media coverage. Online sentiments were also challenging to amass due to limited awareness of the production of automotives, which consisted mainly of employee reviews. |
-| **Business Impact**   | Identifying the gaps between self-reported ESG performance and public sentiment will ensure unbiased ESG performance evaluation. Investors focused on SMEs can use ESG products with translation capacities to capture online sentiments from local news. Where public sentiment is low, relying on third-party databases that track corporate misconduct like violationtracker.goodjobsfirst.org is advisable.  |
+| **Business Impact**   | Identifying the gaps between self-reported ESG performance and public sentiment will ensure unbiased ESG performance evaluation. Investors focused on SMEs can use ESG products with translation capacities to capture online sentiments from local news. Where public sentiment is low, relying on third-party databases that track corporate misconduct like `violationtracker.goodjobsfirst.org` is advisable.  |
 
 
 ### Question 10: How can we measure the long-term impact of ESG performance on company sustainability and financial outcomes?
