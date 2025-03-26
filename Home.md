@@ -103,5 +103,12 @@ By allowing customization on the subset of indicators, investors and ESG analyst
 By enabling analysts to manually configure the weights of sentiment analysis on the final score, they can implement rule-based adjustments to specially account for problematic companies with a history of controversy, which can be identified from the inclusion of external sources. This optimizes the strategic allocation of specialists for third-party auditing and verification.
 
 ## Recommendations
+Businesses can invest in LLMs trained on guideline-specific ESG terminology to process informal data across the supply chain. In the regions with lower ESG awareness, the LLM maps synonyms to standardized terms and structures reports, improving data quality and transparency for future reporting.
+
+For ESG analysts, LLMs can flag emerging phrases or track increased usage of specific terms in standards. Automated updates ensure model indicators stay aligned with the latest developments.
+
+Investors can select indicators to generate tailored ESG scores, supporting investment decisions and forming the basis of ESG scoring products.
+
+ESG scoring or consultancy firms can apply safeguards such as removing sentiment weights when positive sentiment exceeds thresholds or controversies arise. These cases can be flagged for manual review or third-party verification, enhancing the integrity of ESG scores.
 
 ## Conclusion and Final Steps
