@@ -112,3 +112,6 @@ Investors can select indicators to generate tailored ESG scores, supporting inve
 ESG scoring or consultancy firms can apply safeguards such as removing sentiment weights when positive sentiment exceeds thresholds or controversies arise. These cases can be flagged for manual review or third-party verification, enhancing the integrity of ESG scores.
 
 ## Conclusion and Final Steps
+Overall, variability in location and standards complicate ESG scoring and comparison.
+
+Future work could implement advanced AI models to find stronger correlations and industry-specific patterns between ESG indicators and financial performance. This can help the algorithm generate feasible and data-driven recommendations. Another improvement is to further automate ESG context generation. By improving on models like ESG-BERT to generate accurate context for the selected ESG indicators in the model, we can reduce the reliance on manual configuration and expert intervention. This makes the ESG product more accessible for small-scale operations or companies at the start of their sustainability journey. This also increases the scalability and efficiency of the model, critical for long-term use.
