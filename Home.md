@@ -106,24 +106,25 @@
 
 
 ## Insights and Business Impact
-By developing a dependable and streamlined ESG data extraction process, investors and stakeholders can effectively evaluate a company's ESG performance, enabling them to focus on the most critical risks flagged out by the model, rather than going through all aspects of the report.
+By developing a reliable and streamlined ESG extraction process using full-text embedding techniques, investors and stakeholders can accurately assess a company’s ESG performance, enabling them to focus on the most critical risks flagged by the model without reviewing every detail.
 
-By revealing the keyword-based scoring metric for ESG report quality, businesses can strategically format their report to maximize their scores, encouraging compliance to industry best practices in report structure, indicators used, and terminology followed.
+Revealing a keyword-based scoring metric for report quality allows businesses to strategically format their reports to maximize scores, promoting compliance with industry best practices in structure, indicator selection, and terminology.
 
-By allowing customization on the subset of indicators, investors and ESG analysts can adapt the algorithm to their own financial and professional priorities, facilitating speedy information retrieval, optimizing the identification of ESG weaknesses of their focus (identified by lower scores) and increasing stakeholder engagement.
+Customizing the subset of indicators lets investors and ESG analysts tailor the algorithm to their specific priorities, facilitating rapid information retrieval, pinpointing key ESG weaknesses, and boosting stakeholder engagement. These actors can also adapt the algorithm to measure a business’s alignment with their own financial and professional priorities.
 
-By enabling analysts to manually configure the weights of sentiment analysis on the final score, they can implement rule-based adjustments to specially account for problematic companies with a history of controversy, which can be identified from the inclusion of external sources. This optimizes the strategic allocation of specialists for third-party auditing and verification.
+Furthermore, by enabling analysts to manually adjust sentiment analysis weights on the final score, rule-based refinements can be applied to account for companies with a history of controversy—detected through external data. This targeted approach optimizes the allocation of resources for third-party auditing and verification, ensuring focused oversight where it matters most.
 
 ## Recommendations
-Businesses can invest in LLMs trained on guideline-specific ESG terminology to process informal data across the supply chain. In the regions with lower ESG awareness, the LLM maps synonyms to standardized terms and structures reports, improving data quality and transparency for future reporting.
+To enhance ESG data collection and reporting, businesses should implement Large Language Models (LLMs) trained on guideline-specific terminology across their supply chains. In regions with lower ESG awareness, these LLMs can standardize reports by mapping synonyms to established terms and organizing content into structured sections, thereby improving data quality, transparency, and availability for future reporting. Furthermore, this will improve the efficiency of businesses in assessing their own ESG performance as well.
 
-For ESG analysts, LLMs can flag emerging phrases or track increased usage of specific terms in standards. Automated updates ensure model indicators stay aligned with the latest developments.
+For ESG analysts, developing LLMs capable of identifying emerging phrases or tracking the increased adoption of specific terms within standards is crucial. Automating the integration of updated terminology into model indicators ensures alignment with the latest developments, maintaining the relevance and accuracy of model extraction results.
 
-Investors can select indicators to generate tailored ESG scores, supporting investment decisions and forming the basis of ESG scoring products.
+Investors should define relevant ESG indicators for the automated extraction pipeline to generate customized scores that align with their investment profiles. This approach not only supports informed investment decisions but also offers ESG scoring companies the opportunity to develop tailored products that meet diverse investor needs.
 
-ESG scoring or consultancy firms can apply safeguards such as removing sentiment weights when positive sentiment exceeds thresholds or controversies arise. These cases can be flagged for manual review or third-party verification, enhancing the integrity of ESG scores.
+To achieve greater quality, ESG scoring or consultancy firms must implement safeguards, such as adjusting sentiment weights in cases where positive sentiment exceeds industry thresholds or when companies face significant controversies. Flagging these instances for manual review or requiring third-party verification enhances the integrity and reliability of ESG scores.
 
 ## Conclusion and Final Steps
-Overall, variability in location and standards complicate ESG scoring and comparison.
+Variability in location and standards complicates ESG scoring and comparison, making it challenging to assess companies consistently across different regions. 
 
-Future work could implement advanced AI models to find stronger correlations and industry-specific patterns between ESG indicators and financial performance. This can help the algorithm generate feasible and data-driven recommendations. Another improvement is to further automate ESG context generation. By improving on models like ESG-BERT to generate accurate context for the selected ESG indicators in the model, we can reduce the reliance on manual configuration and expert intervention. This makes the ESG product more accessible for small-scale operations or companies at the start of their sustainability journey. This also increases the scalability and efficiency of the model, critical for long-term use.
+To address these challenges, future work could implement advanced AI models to find stronger correlations and industry-specific patterns between ESG indicators and financial performance, helping the algorithm generate feasible and data-driven recommendations. Another improvement is to further automate ESG context generation. By enhancing models like ESG-BERT to generate accurate context for the selected ESG indicators, reliance on manual configuration and expert intervention can be reduced. This would make ESG products more accessible for small-scale operations or companies at the start of their sustainability journey, increasing scalability and efficiency, critical for long-term use.
+
