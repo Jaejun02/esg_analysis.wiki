@@ -100,10 +100,9 @@
 
 |                       |       |
 |-----------------------|------|
-| **Data and Analysis**       | We gathered financial data from leading automotive companies alongside their ESG scores over multiple years and applied panel regression analysis—a robust method capturing both cross-sectional and time-series variations—to understand the long-term impact of ESG performance, using log-transformed market capitalization as the dependent variable with ESG scores and control variables such as industry classification and macroeconomic factors. |
+| **Data and Analysis**       | We gathered financial data from leading automotive companies alongside their ESG scores over multiple years and applied panel regression analysis (a robust method capturing both cross-sectional and time-series variations) to understand the long-term impact of ESG performance, using log-transformed market capitalization as the dependent variable with ESG scores and control variables such as industry classification and macroeconomic factors. |
 | **Key Insight**   | The analysis indicates a strong positive correlation between higher ESG scores and market capitalization. In essence, automotive companies that invest in robust ESG practices tend to experience more substantial financial growth and stability over time, suggesting that ESG initiatives are a key driver of long-term corporate resilience. |
-| **Business Impact**   | For automotive companies, these findings underscore the strategic importance of integrating ESG initiatives into their core business practices. Enhanced ESG performance not only drives sustainable financial outcomes but also boosts investor confidence. 
-Investors should consider ESG metrics as a vital component in their decision-making processes, recognizing that firms with strong ESG practices are likely to deliver stable and reliable long-term growth. |
+| **Business Impact**   | For automotive companies, these findings underscore the strategic importance of integrating ESG initiatives into their core business practices. Enhanced ESG performance not only drives sustainable financial outcomes but also boosts investor confidence. Investors should consider ESG metrics as a vital component in their decision-making processes, recognizing that firms with strong ESG practices are likely to deliver stable and reliable long-term growth. |
 
 
 ## Insights and Business Impact
