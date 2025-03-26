@@ -8,8 +8,10 @@
 5. [Conclusion and Final Steps](#conclusion-and-final-steps)
 
 ## Project Overview
-| **Problem Statement**       | Text |
+
+| **Objective**       | Text |
 |-----------------------|------|
+| **Problem Statement**       | Text |
 | **Industry Context**   | Text |
 | **Why It's a Problem**   | Text |
 
