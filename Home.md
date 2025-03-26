@@ -19,10 +19,10 @@
 
 ### Question 1: How can we develop an effective NLP algorithm to extract ESG information from unstructured reports?
 
-| **Data and Analysis**       | Text |
+| **Data and Analysis**       | Our approach to extracting ESG information involved using OCR and layout analysis to extract text and tables, followed by LLMs to extract indicator-specific data. The key challenge was providing the right context. We tested three methods: (1) classifying sentences with ESG-BERT, (2) embedding section summaries in a vector database for semantic and key-word retrieval, and (3) embedding full sections instead of summaries for retrieval. |
 |-----------------------|------|
-| **Key Insight**   | Text |
-| **Business Impact**   | Text |
+| **Key Insight**   | Our trials showed that ESG-BERT often misclassified key ESG information, and some models were biased, predicting the same label over 80% of the time. The summarized-text vector database performed poorly due to information loss, while the full-text embedded vector database achieved 84% accuracy in retrieving relevant context. As a result, we adopted a full-text embedded vector database and an LLM for effective ESG information extraction. |
+| **Business Impact**   | Businesses, especially in volatile industries like automotive, should use both quantitative and qualitative methods to demonstrate the quality of their governance. Quantitative metrics, such as "Years of Experience" and "Remuneration," help convey confidence and sustainability to investors. These values also allow for time-based analysis, where improvements can signal positive growth to investors. |
 
 ### Question 2: How can we ensure the accuracy and reliability of the extracted ESG information?
 
