@@ -9,7 +9,7 @@
 
 ## Project Overview
 
-| **Objective**       | This project aims to develop an automated ESG data extraction system that extracts and evaluates key ESG-related information from ESG reports, presenting actionable insights in an accessible format to various stakeholders through a PowerBI dashboard.|
+\# | **Objective**       | This project aims to develop an automated ESG data extraction system that extracts and evaluates key ESG-related information from ESG reports, presenting actionable insights in an accessible format to various stakeholders through a PowerBI dashboard.|
 |-----------------------|------|
 | **Problem Statement**       | The automotive industry faces increasing pressure to enhance sustainability and ESG transparency. However, varying reporting frameworks (e.g., GRI, SASB, SGX) lead to inconsistent disclosures, hindering performance benchmarking. ESG data is often embedded in lengthy, unstructured reports, making timely and reliable analysis difficult and inefficient for stakeholders evaluating a company's sustainability and ethical performance. |
 | **Industry Context**   | As the world’s second-largest revenue-generating industry, automotive manufacturing operates a complex, resource-intensive global supply chain with significant ESG implications. With road transportation vehicles accounting for 19% of global GHG emissions, the industry faces growing pressure to accelerate decarbonization. Both regulators and investors are raising ESG expectations, making reporting crucial for compliance and competitive positioning. |
